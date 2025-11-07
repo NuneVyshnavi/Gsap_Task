@@ -1,0 +1,38 @@
+gsap.from(".main *",{
+   x:30,
+   y:40,
+   opacity:0,
+   duration:3,
+   delay:2,
+   stagger:0.5,
+   scrollTrigger:".main"
+})
+gsap.from(".page1>h1",{
+   opacity:0,
+   duration:3,
+   delay:2,
+   stagger:0.5,
+   scrollTrigger:".page1>h1"
+})
+gsap.from(".page2>h1",{
+    rotate:360,
+    color:"green",
+    duration:2,
+    delay:1,
+    repeat:-1,
+    scrollTrigger:".page2>h1"
+})
+gsap.from(".page3>img",{
+    opacity:0,
+    x:-400,
+    delay:2,
+    duration:1,
+    scrollTrigger:".page3>img"
+})
+gsap.from(".page3>p",{
+    opacity:0,
+    x:400,
+    duration:3,
+    delay:2,
+    scrollTrigger:".page3>p"
+})

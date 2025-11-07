@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            display: flex;
+            justify-content: space-between;
+            background-color: yellowgreen;
+        }
+        .submain{
+            display: flex;
+            /* justify-content: space-between; */
+            align-items: center;
+            column-gap:20px;
+        }
+        .page1{
+            height: 100vh;
+            width: 100%;
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .page2{
+            height: 100vh;
+            width: 100%;
+            background-color: pink;
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+        }
+        .page3{
+            height: 100vh;
+            width: 100%;
+            background-color:lightcoral;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .page3>img{
+           height: 30vh;
+           width: 30%;
+        }
+        .page3>p{
+            height: 30vh;
+           width: 40%; 
+           background-color: aqua;
+           text-align: center;
+        }
+        .page1>h1{
+            scale:0.5;
+        }
+    </style>
+</head>
+<body>
+    <nav class="main">
+        <h1>VS Food's</h1>
+        <nav class="submain">
+            <p>Home</p>
+            <p>About</p>
+            <p>Contact</p>
+            <p>Services</p>
+        </nav>
+    </nav>
+
+    <section class="page1">
+        <h1>Menu</h1>
+    </section>
+
+    <section class="page2">
+        <h1>VS Restuarants</h1>
+    </section>
+
+    <section class="page3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-vDCA0wl70Rj1zzCdS4ZR5yScZuw5uyLbgg&s" alt="">
+        <p>VS Foods can refer to a fast-food restaurant in Ramapuram, Chennai, or a Thiruvottiyur-based seafood and meat delivery app. The fast-food restaurant serves items like burgers, pizza, and rolls, while the app focuses on directly sourcing seafood and meat from a large market. </p>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/CustomEase.min.js" integrity="sha512-CuvnoNrIlhT8htAhjvvnA7EB4sUHfRvfFsjq+JvAKPotN8LlelK/lQgX+u9Gxxsl0+lXmEWRMLPv/oKT1W3dPw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./task5.js"></script>
+</body>
+</html>
